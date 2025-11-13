@@ -1,0 +1,76 @@
+{
+  "_AutoComplete-CD2Jtc1x.js": {
+    "file": "AutoComplete-CD2Jtc1x.js",
+    "name": "AutoComplete",
+    "imports": [
+      "_vue-DSfpzftO.js"
+    ]
+  },
+  "_vue-!~{004}~.js": {
+    "file": "assets/vue-CMXOvwpj.css",
+    "src": "_vue-!~{004}~.js"
+  },
+  "_vue-DSfpzftO.js": {
+    "file": "vue-DSfpzftO.js",
+    "name": "vue",
+    "css": [
+      "assets/vue-CMXOvwpj.css"
+    ],
+    "assets": [
+      "assets/primeicons-DMOk5skT.eot",
+      "assets/primeicons-C6QP2o4f.woff2",
+      "assets/primeicons-WjwUDZjB.woff",
+      "assets/primeicons-MpK4pl85.ttf",
+      "assets/primeicons-Dr5RGzOO.svg"
+    ]
+  },
+  "classes/Modules/CrossSelling/www/js/entry.js": {
+    "file": "modules/CrossSelling-MixHCe52.js",
+    "name": "modules/CrossSelling",
+    "src": "classes/Modules/CrossSelling/www/js/entry.js",
+    "isEntry": true,
+    "imports": [
+      "_vue-DSfpzftO.js",
+      "_AutoComplete-CD2Jtc1x.js"
+    ]
+  },
+  "classes/Modules/MatrixProduct/www/js/entry.js": {
+    "file": "modules/MatrixProduct-CUf6MXlE.js",
+    "name": "modules/MatrixProduct",
+    "src": "classes/Modules/MatrixProduct/www/js/entry.js",
+    "isEntry": true,
+    "imports": [
+      "_vue-DSfpzftO.js",
+      "_AutoComplete-CD2Jtc1x.js"
+    ]
+  },
+  "classes/Modules/ShippingMethod/www/js/shipment.entry.js": {
+    "file": "modules/ShippingMethod-shipment-BCRK0ltB.js",
+    "name": "modules/ShippingMethod-shipment",
+    "src": "classes/Modules/ShippingMethod/www/js/shipment.entry.js",
+    "isEntry": true,
+    "imports": [
+      "_vue-DSfpzftO.js"
+    ]
+  },
+  "node_modules/primeicons/fonts/primeicons.eot": {
+    "file": "assets/primeicons-DMOk5skT.eot",
+    "src": "node_modules/primeicons/fonts/primeicons.eot"
+  },
+  "node_modules/primeicons/fonts/primeicons.svg": {
+    "file": "assets/primeicons-Dr5RGzOO.svg",
+    "src": "node_modules/primeicons/fonts/primeicons.svg"
+  },
+  "node_modules/primeicons/fonts/primeicons.ttf": {
+    "file": "assets/primeicons-MpK4pl85.ttf",
+    "src": "node_modules/primeicons/fonts/primeicons.ttf"
+  },
+  "node_modules/primeicons/fonts/primeicons.woff": {
+    "file": "assets/primeicons-WjwUDZjB.woff",
+    "src": "node_modules/primeicons/fonts/primeicons.woff"
+  },
+  "node_modules/primeicons/fonts/primeicons.woff2": {
+    "file": "assets/primeicons-C6QP2o4f.woff2",
+    "src": "node_modules/primeicons/fonts/primeicons.woff2"
+  }
+}

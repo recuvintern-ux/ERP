@@ -1,0 +1,14 @@
+parameters:
+  level: 5
+  paths:
+    - classes
+    - www
+  excludePaths:
+    - vendor
+    - backup
+    - userdata
+  checkMissingIterableValueType: true
+  checkGenericClassInNonGenericObjectType: true
+  reportUnmatchedIgnoredErrors: true
+  treatPhpDocTypesAsCertain: false
+  inferPrivatePropertyTypeFromConstructor: true
